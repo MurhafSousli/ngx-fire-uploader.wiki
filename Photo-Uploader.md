@@ -46,7 +46,7 @@ The most basic usage is to get the uploaded picture URL from `(value)` output
 <button (click)="uploader.start()">Upload photo</button>
 ```
 
-Full list of inputs and outputs
+### Full list of inputs and outputs
 
 ```ts
  <fire-photo [id]="instanceId"
