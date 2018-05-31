@@ -86,7 +86,7 @@ import { FirePhotoComponent } from '@ngx-fire-uploader/photo';
 @Component({
    ...
 })
-export class SettingsPage {
+export class EditProfileComponent {
   
   @ViewChild(FirePhotoComponent) uploader: FirePhotoComponent;
 
