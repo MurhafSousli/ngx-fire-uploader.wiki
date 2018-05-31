@@ -45,3 +45,59 @@ The most basic usage is to get the uploaded picture URL from `(value)` output
 
 <button (click)="uploader.start()">Upload photo</button>
 ```
+
+Full list of inputs and outputs
+
+```ts
+ <fire-photo [id]="instanceId"
+             [src]="settings.coverPic"
+             [loadingTemplate]="loadingTemplate"
+             [disabled]="false"
+             [dropZone]="true"
+             [uniqueName]="false"
+             [paramName]="'user-photo'"
+             [paramDir]="'profile-pictures'"
+             [autoStart]="true"
+             [thumbWidth]="100"
+             [thumbHeight]="100"
+             [thumbMethod]="'contain'"
+             [resizeMethod]="'crop'"
+             [resizeWidth]="600"
+             [resizeHeight]="600"
+             [resizeQuality]="1"
+             (active)="onActive($event)"
+             (progress)="onProgress($event)"
+             (files)="onFiles($event)"
+             (reset)="onReset()"
+             (value)="onDownloadURL($event)"
+             (success)="onSuccess($event)"
+             (error)="onError($event)"
+             (complete)="onDownloadURL($event)">
+   Change cover photo
+</fire-photo>
+```
+
+You call functions from your template directly or from your component
+
+```ts
+import { ViewChild } from '@angular/core';
+import { FirePhotoComponent } from '@ngx-fire-uploader/photo';
+
+@Component({
+   ...
+})
+export class SettingsPage {
+  
+  @ViewChild(FirePhotoComponent) uploader: FirePhotoComponent;
+
+  test() {
+    this.uploader.select();
+    this.uploader.start();
+    this.uploader.pause();
+    this.uploader.resume();
+    this.uploader.cancel();
+    this.uploader.remove();
+    this.uploader.reset();
+  }
+}
+```
