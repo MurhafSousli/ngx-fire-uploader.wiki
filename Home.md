@@ -26,5 +26,5 @@ Angular Fire Uploader is built on top of AngularFire2 to add many of most wanted
 This project contains 3 packages:
 
 * **@ngx-fire-uploader/core** Provides the upload service and drag&drop directive
-* **@ngx-fire-uploader/photo** Provides a component to display and upload profile/cover pictures
+* **@ngx-fire-uploader/photo** Provides a component to display and upload profile picture
 * **@ngx-fire-uploader/manager** Provides a multiple files uploader component
