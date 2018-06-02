@@ -77,27 +77,72 @@ The most basic usage is to get the uploaded picture URL from `(value)` output
 </fire-photo>
 ```
 
-You call functions from your template directly or from your component
+Reactive Form Example
 
 ```ts
 import { ViewChild } from '@angular/core';
 import { FirePhotoComponent } from '@ngx-fire-uploader/photo';
 
 @Component({
-   ...
+   template: `
+    <form *ngIf="form" [formGroup]="form">
+      <div class="cover-photo">
+         <fire-photo [src]="defaultPic" (value)="onDownloadURL($event)">
+           Change profile picture
+         </fire-photo>
+      </div>
+   </form>
+   `
+})
+export class EditProfileComponent {
+
+  form: FormGroup;
+
+  constructor(formBuilder: FormBuilder) { 
+
+    this.form = formBuilder.group({
+      profilePic: [DefaultImageSrc],
+    });
+  }
+  onDownloadURL(downloadURL: string) {
+    this.form.controls['profilePic'].setValue(downloadURL);
+  }
+}
+```
+
+Basic Example
+
+```ts
+import { ViewChild } from '@angular/core';
+import { FirePhotoComponent } from '@ngx-fire-uploader/photo';
+
+@Component({
+   template: `
+      <fire-photo #uploader [src]="defaultPic" (value)="onDownloadURL($event)">
+        Change profile picture
+      </fire-photo>
+   `
 })
 export class EditProfileComponent {
   
   @ViewChild(FirePhotoComponent) uploader: FirePhotoComponent;
 
-  test() {
+  selectFiles() {
     this.uploader.select();
-    this.uploader.start();
-    this.uploader.pause();
-    this.uploader.resume();
-    this.uploader.cancel();
-    this.uploader.remove();
-    this.uploader.reset();
   }
+
+  startUpload() {
+    this.uploader.start();
+  }
+
+  setUploaderConfig(config: FirePhotoConfig) {
+    this.uploader.setConfig(config);
+  }
+  // OTHER FUNCTIONS
+  //  this.uploader.pause();
+  //  this.uploader.resume();
+  //  this.uploader.cancel();
+  //  this.uploader.remove();
+  //  this.uploader.reset();
 }
 ```
