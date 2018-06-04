@@ -49,7 +49,7 @@ FireUploader.ref(id: string, config?: FireUploaderConfig): FireUploaderRef
 | resizeMethod          | 'crop'             | The method used to resize the images before uploading.  |
 | resizeWidth           | null               | Image new width in px.                                  |
 | resizeHeight          | null               | Image new height in px.                                 |
-| resizeQuality         | 1                  | Qualitz of resized image between 0 and 1 (not on Edge). |
+| resizeQuality         | 1                  | Quality of re-sized image between 0 and 1 (not on Edge). |
 | resizeMimeType        | original mime type | The mime type of the resized image e.g. `image/jpeg`.   |
 
 
