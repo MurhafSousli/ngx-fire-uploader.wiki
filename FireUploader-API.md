@@ -20,7 +20,7 @@
 | Name                            | Description                                                              |
 | ------------------------------- | ------------------------------------------------------------------------ |
 | **start()**                     | Start upload task(s)                                                     |
-| **pause()**                     | Pause any current upload task                                            |
+| **pause()**                     | Pause any active upload task                                             |
 | **resume()**                    | Resume any paused upload task                                            |
 | **cancel(boolean?)**            | Cancel uploading - if parameter is true, it deletes any uploaded files   |
 | **cancelItem(FileItem)**        | Cancel file upload for a specific file item                              |
