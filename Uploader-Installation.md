@@ -69,7 +69,7 @@ export class MyComponent implements OnInit, OnDestroy {
     // Get uploader ref
     this.uploaderRef = this._uploader.ref();
 
-    // Get the downloadUrls of the uploaded files
+    // Get the downloadUrls once file(s) are uploaded
     this.uploaderRef.value$.subscribe((downloadURLs: string[]) => {
       console.log(downloadURLs);
     });
