@@ -35,7 +35,7 @@
 
 ```ts
 constructor(private _fireUploader: FireUploader) {
-  // The following line is sufficent to create/get an uploader ref as the default id is `root`.
+  // The following line is sufficient to create or get an uploader ref as the default id is `root`.
   const uploaderRef: FireUploaderRef = _fireUploader.ref();
 
   // If you want to have more than one uploader at the same time, give it an id\
