@@ -45,14 +45,14 @@ FireUploader.ref(id: string, config?: FireUploaderConfig): FireUploaderRef
 | thumbs                | true               | Generate thumbnails for image files.                    |
 | thumbWidth            | 100                | Thumbnail width in px.                                  |
 | thumbHeight           | 100                | Thumbnail height in px.                                 |
-| thumbnailMethod       | 'contain'          | The method used to generate the thumbnails.             |
-| resizeMethod          | 'crop'             | The method used to resize the images before uploading.  |
+| thumbnailMethod       | `contain`          | The method used to generate the thumbnails.             |
+| resizeMethod          | `crop`             | The method used to resize the images before uploading.  |
 | resizeWidth           | null               | Image new width in px.                                  |
 | resizeHeight          | null               | Image new height in px.                                 |
 | resizeQuality         | 1                  | Quality of re-sized image between 0 and 1 (not on Edge). |
 | resizeMimeType        | original mime type | The mime type of the resized image e.g. `image/jpeg`.   |
 
 
- > NOTE: Image resizing will be activated when `resizeWidth` or `resizeHeight` is set
+ > NOTE: Images will be resized before uploading if `resizeWidth` or `resizeHeight` is set
 
 
