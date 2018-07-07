@@ -99,11 +99,12 @@ export class MyComponent implements OnInit, OnDestroy {
     });
   }
 
+  // Open the browser file dialog
   select() {
-    // Opens the browser file dialog
     this.uploaderRef.select();
   }
 
+  // Start uploading
   upload() {
     // If "autoStart" is true in the config, then you don't need this
     this.uploaderRef.start();
