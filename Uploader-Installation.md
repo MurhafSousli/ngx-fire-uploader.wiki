@@ -22,7 +22,7 @@ npm i -S firebase angularfire2 @ngx-fire-uploader/core
 yarn add firebase angularfire2 @ngx-fire-uploader/core
 ```
 
-## Import the module
+## Usage
 
 Import `FireUploaderModule ` in the root module
 
@@ -42,9 +42,6 @@ import { FireUploaderModule } from '@ngx-fire-uploader/core';
 export class AppModule {
 }
 ```
-
-## Usage
-
 
 **Most basic example:**
 
