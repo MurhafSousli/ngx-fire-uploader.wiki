@@ -17,17 +17,17 @@
 
 ## FireUploaderRef Functions
 
-| Name                            | Description                                                              |
-| ------------------------------- | ------------------------------------------------------------------------ |
-| **start()**                     | Start upload task(s)                                                     |
-| **pause()**                     | Pause any active upload task                                             |
-| **resume()**                    | Resume any paused upload task                                            |
-| **cancel(boolean?)**            | Cancel uploading - if parameter is true, it deletes any uploaded files   |
-| **cancelItem(FileItem)**        | Cancel file upload for a specific file item                              |
-| **removeItem(FileItem)**        | Remove the item from the queue, delete it from FireCloud if was uploaded |
-| **addFiles(FileList)**          | Add files manually to the queue                                          |
-| **select()**                    | Open the browser file dialog to select and files to the uploader queue   |
-| **reset(boolean?)**             | Reset the uploader - if parameter is true, it deletes any uploaded files |
+| Name                            | Description                                                                  |
+| ------------------------------- | ---------------------------------------------------------------------------- |
+| **start()**                     | Start upload task(s)                                                         |
+| **pause()**                     | Pause active upload task(s)                                                  |
+| **resume()**                    | Resume paused upload task(s)                                                 |
+| **cancel(boolean?)**            | Cancel upload task(s), if parameter is true, it deletes any uploaded files   |
+| **cancelItem(FileItem)**        | Cancel the upload task for a specific file item                              |
+| **removeItem(FileItem)**        | Remove the item from the queue, delete it from FireCloud if it was uploaded  |
+| **addFiles(FileList)**          | Add files array manually to the queue                                        |
+| **select()**                    | Open the browser file dialog to select and files to the uploader queue       |
+| **reset(boolean?)**             | Reset the uploader - if parameter is true, it deletes any uploaded files     |
 
 ## FireUploader Service API
 
