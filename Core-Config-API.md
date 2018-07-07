@@ -1,31 +1,32 @@
-## Setting FireUploader config globally
+## Set the default config
 
 Using FireUploaderModule
 
 ```ts
-FireUploaderModule.forRoot(config?: FireUploaderConfig)
+FireUploaderModule.forRoot(config)
 ```
 
 Or using FireUploader service 
 
 ```ts
-FireUploader.setConfig(config: FireUploaderConfig, id?: string)
+FireUploader.setConfig(config)
 ```
 
 **id** is optional param used to specify which FireUploaderRef config to set, default: 'root'
 
-## Setting FireUploaderRef config for specific instance
+## Set config for a specific uploader instance
 
-Set the config with FireUploaderRef constructor
+You can set the config when you create a new instance of `FireUploaderRef`
 
 ```ts
-FireUploader.ref(id: string, config?: FireUploaderConfig): FireUploaderRef
+FireUploader.ref('ref-id', config)
 ```
 
 Or
 
 ```ts
-FireUploader.ref(id: string, config?: FireUploaderConfig): FireUploaderRef
+const uploaderRef: FireUploaderRef = FireUploader.ref('ref-id');
+uploaderRef.setConfig(config);
 ```
 
 ## FireUploaderConfig API
