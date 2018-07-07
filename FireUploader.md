@@ -116,15 +116,15 @@ export class MyComponent implements OnInit, OnDestroy {
     // Get uploader ref and set the config
     this.uploaderRef = this._uploader.ref(this.uploaderId, this.uploaderConfig);
 
-    this.uploaderRef.files$.subscribe((file: FileItem) => {
+    this.uploaderRef.files$.subscribe((files: FileItem[]) => {
       // Emits the file items once user add them to the uploader queue (before the upload starts)
       // Suitable for displaying files preview or thumbnails
     });
 
     this.uploaderRef.value$.subscribe((downloadURLs: string[]) => {
-      // Emits the download urls once files are uploaded
-      // Here you get the download urls for the files the have been uploaded successfully.
-      // Suitable to set the download urls in angular forms
+      // Emits the download URLs once files are uploaded
+      // Here you get the download URLs for the files that have been uploaded successfully.
+      // Suitable to set the download URLs in angular forms
     });
 
     this.uploaderRef.complete$.subscribe((files: FileItem[]) => {
