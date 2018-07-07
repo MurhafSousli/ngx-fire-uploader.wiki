@@ -28,6 +28,19 @@
 
 ## FireUploader Service API
 
+`FireUploader` is the gateway to access the uploader reference in your app. use it to create and destroy uploaders references.
+
+```ts
+constructor(private _fireUploader: FireUploader) {
+  // The following line is sufficent to create/get an uploader ref as the default id is `root`.
+  const uploaderRef: FireUploaderRef = _fireUploader.ref();
+
+  // If you want to have more than one uploader at the same time, give it an id\
+  // Uploader's config can also be set as a second optional parameter.
+  const uploaderRef: FireUploaderRef = _fireUploader.ref('root', config);
+}
+```
+
 | Name                           | Description                                           |
 | ------------------------------ | ----------------------------------------------------- |
 | Uploader.**hasRef(id)**        | Check if uploader reference exists.                   |
