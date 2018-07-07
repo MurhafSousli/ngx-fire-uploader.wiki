@@ -45,13 +45,59 @@ export class AppModule {
 
 ## Usage
 
+
+**Most basic example:**
+
+```ts
+import { FireUploader, FireUploaderRef } from '@ngx-fire-uploader/core';
+
+@Component({ 
+  template: `
+    <div class="drop-zone-area" dropZone></div>
+    <button (click)="uploaderRef.select()">select files</button>
+  `
+})
+export class MyComponent implements OnInit, OnDestroy {
+
+  // Fire uploader ref
+  uploaderRef: FireUploaderRef;
+
+  constructor(private _uploader: FireUploader) {
+  }
+
+  ngOnInit() {
+    // Get uploader ref
+    this.uploaderRef = this._uploader.ref();
+
+    // Get the downloadUrls of the uploaded files
+    this.uploaderRef.value$.subscribe((downloadURLs: string[]) => {
+      console.log(downloadURLs);
+    });
+  }
+
+  ngOnDestroy() {
+    this._uploader.destroy();
+  }
+}
+```
+
+
 `FireUploader` is a service, it can be used in components and services, the following basic example will explore the most useful events:
+
+**Another example**
 
 ```ts
 import { FireUploader, FireUploaderRef, FireUploaderConfig } from '@ngx-fire-uploader/core';
 
 
-@Component({ ... })
+@Component({
+  template: `
+    <div class="drop-zone-area" dropZone>Drop files to here</div>
+    <button (click)="select()">Select Files</button>
+    <button (click)="start()">Start Upload</button>
+    <button (click)="cancel()">Cancel Upload</button>
+  `
+})
 export class MyComponent implements OnInit, OnDestroy {
 
   // Fire uploader ref
