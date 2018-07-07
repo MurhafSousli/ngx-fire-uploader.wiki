@@ -1,30 +1,33 @@
 ## FireUploaderRef Events
 
-| Name           | Description                                               |
-| -------------- | --------------------------------------------------------- |
-| state$         | Stream that emits when FireUploderRef state is changed.   |
-| files          | Stream that emits when new files are added to the queue.  |
-| progress       | Stream that emits when total upload progress.             |
-| active         | Stream that emits when uploading starts or stops.         |
-| success        | Stream that emits when a file is successfully uploaded.   |
-| complete       | Stream that emits when the upload operation has finished. |
-| reset          | Stream that emits when the uploader resets.               |
-| error          | Stream that emits when an error occurs.                   |
-| cancel         | Stream that emits when a uploading is cancelled.          |
-| remove         | Stream that emits when a file is removed.                 |
+| Name                | Description                                                 |
+| ------------------- | ----------------------------------------------------------- |
+| **state$**          | Stream that emits when FireUploderRef state is changed.     |
+| **files$**          | Stream that emits when new files are added to the queue.    |
+| **value$**          | Stream that emits when download URLs of the uploaded files. |
+| **progress$**       | Stream that emits when total upload progress.               |
+| **active$**         | Stream that emits when uploading starts or stops.           |
+| **success$**        | Stream that emits when a file is successfully uploaded.     |
+| **complete$**       | Stream that emits when the upload operation has finished.   |
+| **error$**          | Stream that emits when an error occurs.                     |
+| **cancel$**         | Stream that emits when a uploading is canceled.             |
+| **remove$**         | Stream that emits when a file is removed.                   |
+| **reset$**          | Stream that emits when the uploader resets.                 |
 
 
 ## FireUploaderRef Functions
 
-| Name                      | Description                                           |
-| ------------------------- | ----------------------------------------------------- |
-| Uploader.**start()**      | Start file upload.                                    |
-| Uploader.**addFiles()**   | Add files to the queue.                               |
-| Uploader.**removeFile()** | Remove file from the queue.                           |
-| Uploader.**pause()**      | Pause all files that are being uploaded.              |
-| Uploader.**resume()**     | Resume all files that are being paused.               |
-| Uploader.**cancel()**     | Cancel file upload.                                   |
-| Uploader.**clear()**      | Clear the queue, reset the uploader.                  |
+| Name                            | Description                                                              |
+| ------------------------------- | ------------------------------------------------------------------------ |
+| **start()**                     | Start upload task(s)                                                     |
+| **pause()**                     | Pause any current upload task                                            |
+| **resume()**                    | Resume any paused upload task                                            |
+| **cancel(boolean)**             | Cancel uploading - if parameter is true, it deletes any uploaded files   |
+| **cancelItem(FileItem)**        | Cancel file upload for a specific file item                              |
+| **removeItem(FileItem)**        | Remove the item from the queue, delete it from FireCloud if was uploaded |
+| **addFiles(FileList)**          | Add files manually to the queue                                          |
+| **select()**                    | Open the browser file dialog to select and files to the uploader queue   |
+| **reset(boolean)**              | Reset the uploader - if parameter is true, it deletes any uploaded files |
 
 ## FireUploader Service API
 
