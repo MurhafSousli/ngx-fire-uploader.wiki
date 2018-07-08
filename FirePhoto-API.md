@@ -22,11 +22,11 @@
 
 | Name              | Description                                                 |
 | ----------------- | ----------------------------------------------------------- |
-| **(progress)**    | Stream that emits upload progress.                          |
+| **(progress)**    | Stream that emits uploading progress.                       |
 | **(file)**        | Stream that emits when an image file is selected.           |
-| **(value)**       | Stream that emits when the download URL once available.     |
-| **(complete)**    | Stream that emits when the upload operation has finished.   |
-| **(active)**      | Stream that emits when uploading starts and stops.          |
+| **(value)**       | Stream that emits the download URL once available.          |
+| **(complete)**    | Stream that emits once the upload operation has finished.   |
+| **(active)**      | Stream that emits uploading active state.                   |
 | **(error)**       | Stream that emits when an error occurs.                     |
 
 ## Functions
@@ -34,7 +34,7 @@
 | Name              | Description                                             |
 | ----------------- | ------------------------------------------------------- |
 | **select()**      | Open the browser file dialog to select the file.        |
-| **start()**       | Start upload task.                                      |
-| **pause()**       | Pause active upload task.                               |
-| **resume()**      | Resume paused upload task.                              |
+| **start()**       | Start the upload task.                                  |
+| **pause()**       | Pause the active upload task.                           |
+| **resume()**      | Resume the upload task.                                 |
 | **reset()**       | Reset the uploader.                                     |
