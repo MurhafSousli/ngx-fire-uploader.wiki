@@ -1,6 +1,6 @@
 ## Overview
 
-`<fire-manager>` is a component meant for uploading a mutliple files to firebase cloud.
+`<fire-manager>` is a component meant for uploading multiple files to firebase cloud.
 
 ## Usage
 
