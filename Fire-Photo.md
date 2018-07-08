@@ -25,7 +25,7 @@ export class AppModule {
 
 Now you can add `<fire-photo>` in your component template.
 
-`<fire-photo [src]="defaultImg" [disabled]="false"></fire-photo>` acts just like `<img [src]="defaultImg">`.
+`<fire-photo [src]="defaultImg" [disabled]="true"></fire-photo>` acts just like `<img [src]="defaultImg">`.
 
 When `[disabled]` is **false**, A placeholder overlay will show on top of the default image and user will be able to drop an image file on it or he can click to open the browser file dialog (similar to Twitter).
 
