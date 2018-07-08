@@ -46,12 +46,11 @@ uploaderRef.setConfig(config);
 | thumbs                | true               | Generate thumbnails for image files.                    |
 | thumbWidth            | 100                | Thumbnail width in px.                                  |
 | thumbHeight           | 100                | Thumbnail height in px.                                 |
-| thumbnailMethod       | `contain`          | The method used to generate the thumbnails.             |
+| thumbMethod           | `contain`          | The method used to generate the thumbnails.             |
 | resizeMethod          | `crop`             | The method used to resize the images before uploading.  |
 | resizeWidth           | null               | Image new width in px.                                  |
 | resizeHeight          | null               | Image new height in px.                                 |
-| resizeQuality         | 1                  | Quality of re-sized image between 0 and 1 (not on Edge). |
-| resizeMimeType        | original mime type | The mime type of the resized image e.g. `image/jpeg`.   |
+| resizeQuality         | 1                  | Quality of re-sized image between 0 and 1 (not on Edge).|
 
 
  > NOTE: Images will be resized before uploading if `resizeWidth` or `resizeHeight` is set
