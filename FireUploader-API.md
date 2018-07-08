@@ -1,18 +1,18 @@
 ## FireUploaderRef Events
 
-| Name                | Description                                                 |
-| ------------------- | ----------------------------------------------------------- |
-| **state$**          | Stream that emits when FireUploderRef state is changed.     |
-| **files$**          | Stream that emits when new files are added to the queue.    |
-| **value$**          | Stream that emits when download URLs of the uploaded files. |
-| **progress$**       | Stream that emits when total upload progress.               |
-| **active$**         | Stream that emits when uploading starts or stops.           |
-| **success$**        | Stream that emits when a file is successfully uploaded.     |
-| **complete$**       | Stream that emits when the upload operation has finished.   |
-| **error$**          | Stream that emits when an error occurs.                     |
-| **cancel$**         | Stream that emits when a uploading is canceled.             |
-| **remove$**         | Stream that emits when a file is removed.                   |
-| **reset$**          | Stream that emits when the uploader resets.                 |
+| Name                | Description                                                        |
+| ------------------- | ------------------------------------------------------------------ |
+| **state$**          | Stream that emits when uploader state is changed.                  |
+| **files$**          | Stream that emits when new files are added to the queue.           |
+| **value$**          | Stream that emits when download URLs of the uploaded files.        |
+| **progress$**       | Stream that emits when total upload progress.                      |
+| **active$**         | Stream that emits when uploading starts or stops.                  |
+| **success$**        | Stream that emits the file item once it is uploaded successfully.  |
+| **complete$**       | Stream that emits when the upload operation has finished.          |
+| **error$**          | Stream that emits when an error occurs.                            |
+| **cancel$**         | Stream that emits when a uploading is canceled.                    |
+| **remove$**         | Stream that emits when a file is removed.                          |
+| **reset$**          | Stream that emits when the uploader resets.                        |
 
 
 ## FireUploaderRef Functions
