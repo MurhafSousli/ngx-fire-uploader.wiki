@@ -22,7 +22,7 @@ You might only use this to read the state of the file item.
 | name           | File name                                                |
 | type           | File type                                                |
 | extension      | File extension                                           |
-| thumbnail      | File thumbnail (if the file is an image                  |
+| thumbnail      | File thumbnail (if the file is an image)                 |
 | downloadURL    | File download URL after it is uploaded                   |
 | active         | Whether the file is being uploaded                       |
 | state          | Upload task state from `AngularFireStorage`              |
