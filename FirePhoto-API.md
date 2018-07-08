@@ -4,7 +4,7 @@
 | ----------------------- | ---------------------- | ------------------------------------------------------- |
 | **[id]**                | null                   | Uploader reference id.                                  |
 | **[loadingTemplate]**   | default loading icon   | Embed custom loading template.                          |
-| **[disabled]**          | false                  | Disable the uploader acts as a normal img element.      |
+| **[disabled]**          | false                  | Disable the uploader.                                   |
 | **[src]**               | null                   | Default image source.                                   |
 | **[paramName]**         | null                   | Stores file with custom name in the firebase storage.   |
 | **[paramDir]**          | null                   | Stores file in directory, e.g. `photos/{FileName}`.     |
