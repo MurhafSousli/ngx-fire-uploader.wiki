@@ -1,18 +1,10 @@
 ## Set the default config
 
-Using FireUploaderModule
+Default config can be overriden when you import the `FireUploaderModule`
 
 ```ts
 FireUploaderModule.forRoot(config)
 ```
-
-Or using FireUploader service 
-
-```ts
-FireUploader.setConfig(config)
-```
-
-**id** is optional param used to specify which FireUploaderRef config to set, default: 'root'
 
 ## Set config for a specific uploader instance
 
