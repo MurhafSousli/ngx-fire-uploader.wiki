@@ -18,24 +18,23 @@
 | **[resizeHeight]**      | null               | Image new height in px.                                 |
 | **[resizeQuality]**     | null               | Quality of re-sized image between 0 and 1 (not on Edge).|
 
-
 ## Outputs
 
-| Name              | Description                                             |
-| ----------------- | ------------------------------------------------------- |
-| **(progress)**    | Stream that emits when file state is changed            |
-| **(file)**        | Stream that emits when file state is changed            |
-| **(value)**       | Stream that emits when file state is changed            |
-| **(complete)**    | Stream that emits when file state is changed            |
-| **(active)**      | Stream that emits when file state is changed            |
-| **(error)**       | Stream that emits when file state is changed            |
+| Name              | Description                                                 |
+| ----------------- | ----------------------------------------------------------- |
+| **(progress)**    | Stream that emits upload progress.                          |
+| **(file)**        | Stream that emits when an image file is selected.           |
+| **(value)**       | Stream that emits when the download URL once available.     |
+| **(complete)**    | Stream that emits when the upload operation has finished.   |
+| **(active)**      | Stream that emits when uploading starts and stops.          |
+| **(error)**       | Stream that emits when an error occurs.                     |
 
 ## Functions
 
-
+| Name              | Description                                             |
 | ----------------- | ------------------------------------------------------- |
-| **select()**      | Stream that emits when file state is changed            |
-| **start()**       | Stream that emits when file state is changed            |
-| **pause()**       | Stream that emits when file state is changed            |
-| **resume()**      | Stream that emits when file state is changed            |
-| **reset()**       | Stream that emits when file state is changed            |
+| **select()**      | Open the browser file dialog to select the file.        |
+| **start()**       | Start upload task.                                      |
+| **pause()**       | Pause active upload task.                               |
+| **resume()**      | Resume paused upload task.                              |
+| **reset()**       | Reset the uploader.                                     |
