@@ -54,7 +54,6 @@ Once an image is selected, a preview image will replace the default image.
 </button>
 ```
 ```ts
-import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { FirePhotoComponent } from '@ngx-fire-uploader/photo';
 
 @Component({ ... })
