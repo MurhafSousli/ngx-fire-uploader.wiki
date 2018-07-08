@@ -15,7 +15,7 @@ import { FirePhotoModule } from '@ngx-fire-uploader/photo';
   imports: [
     // ...
     AngularFireModule.initializeApp(environment.firebase),
-    AngularFireStorageModule
+    AngularFireStorageModule,
     FirePhotoModule.forRoot()
   ]
 })
@@ -68,7 +68,7 @@ export class ProfilePicExampleComponent {
     this.disabled = true;
   }
 
-  cancel(profileUploader: FirePhotoComponent) {
+  cancel(uploader: FirePhotoComponent) {
     uploader.reset();
     this.disabled = true;
   }
