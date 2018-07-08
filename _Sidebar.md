@@ -6,6 +6,6 @@
 * [**FirePhoto**](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/Fire-Photo)
   * [FirePhoto API](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/FirePhoto-API)
 
-* [**FireManager**]()
-  * [Component API]()
+* [**FireManager**](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/Fire-Manager)
+  * [Component API](FireManager-API)
 
