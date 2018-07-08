@@ -3,8 +3,8 @@
   * [Uploader Config API](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/FireUploader-Config-API)
   * [FileItem API](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/FileItem-API)
 
-* [**FirePhoto**]()
-  * [Component API]()
+* [**FirePhoto**](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/Fire-Photo)
+  * [FirePhoto API](https://github.com/MurhafSousli/ngx-fire-uploader/wiki/FirePhoto-API)
 
 * [**FireManager**]()
   * [Component API]()
