@@ -28,7 +28,7 @@ uploaderRef.setConfig(config);
 | --------------------- | ------------------ | ------------------------------------------------------- |
 | **paramName**         | null               | Stores file with custom name in the firebase storage.   |
 | **paramDir**          | null               | Stores file in directory, e.g. `photos/{FileName}`.     |
-| **uniqueName**        | true               | Adds current date to file's name.                       |
+| **uniqueName**        | true               | Adds firebase timestamp to file's name.                 |
 | **multiple**          | true               | Enables multiple file select.                           |
 | **accept**            | null               | The accepted files types.                               |
 | **parallelUploads**   | 1                  | Maximum number of files uploading at a time.            |
