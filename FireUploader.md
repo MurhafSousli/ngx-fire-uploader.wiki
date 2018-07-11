@@ -1,12 +1,14 @@
 ## Overview
 
-`FireUploader` is a plugin that extends `AngularFireStorage` service to help you manage files upload easily.
+`FireUploader` is a file upload service that extends `AngularFireStorage` with:
 
-- It provides `dropZone` directive to convert any element in your template to a file drop zone.
-- It provide `select()` function that opens the browser file dialog without the need to create input file element in your template.
-- It has built-in functions to help you organize the uploaded files in the cloud like specifying directory, prefixing file names, prevent duplication.
-- It also has some utlities functions to resize image files.
-- Many useful events.
+* Multiple file selection
+* Drag & drop support
+* Total progress state
+* Parallel uploads
+* Validation
+* Preview images
+* Ability to resize images before uploading
 
 ## Installation
 
