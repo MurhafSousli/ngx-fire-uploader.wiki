@@ -16,6 +16,7 @@ import { FirePhotoModule } from '@ngx-fire-uploader/photo';
     // ...
     AngularFireModule.initializeApp(environment.firebase),
     AngularFireStorageModule,
+    FireUploaderModule.forRoot()
     FirePhotoModule.forRoot()
   ]
 })
