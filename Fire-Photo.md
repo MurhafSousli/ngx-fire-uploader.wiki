@@ -9,6 +9,7 @@ Import the `FirePhotoModule`
 ```ts
 import { AngularFireModule } from 'angularfire2';
 import { AngularFireStorageModule } from 'angularfire2/storage';
+import { FireUploaderModule } from '@ngx-fire-uploader/core';
 import { FirePhotoModule } from '@ngx-fire-uploader/photo';
 
 @NgModule({
