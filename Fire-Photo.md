@@ -25,57 +25,75 @@ export class AppModule {
 }
 ```
 
-Now you can add `<fire-photo>` in your component template.
+Now you can use `<fire-photo>`.
 
-`<fire-photo [src]="defaultImg" [disabled]="true"></fire-photo>` acts just like `<img [src]="defaultImg">`.
+```html
+<fire-photo [(value)]="photo" [disabled]="true"></fire-photo>
+``` 
+
+acts just like `<img [src]="photo">`.
 
 When `[disabled]` is **false**, A placeholder overlay will show on top of the default image and user will be able to drop an image file on it or he can click to open the browser file dialog (similar to Twitter).
 
 Once an image is selected, a preview image will replace the default image.
 
-**Example:**
+
+## Examples
+
+
+### Two-ways data binding
 
 ```html
-<fire-photo #photoUploader
-            [src]="defaultProfilePhoto"
-            [disabled]="disabled"
-            (value)="onPhotoDownloadUrl($event)">
-  Upload Profile Photo
+<fire-photo [(value)]="photoURL">
+   Upload Cover Photo
 </fire-photo>
-
-<button *ngIf="disabled" class="btn btn-orange" (click)="disabled = false">
-   Change Photo
-</button>
-
-<button *ngIf="!disabled" class="btn" (click)="cancel(photoUploader)">
-   Cancel
-</button>
-
-<button *ngIf="!disabled" class="btn btn-orange" (click)="saveChanges(photoUploader)">
-   Save Changes
-</button>
 ```
+
 ```ts
-import { FirePhotoComponent } from '@ngx-fire-uploader/photo';
+export class FormExampleComponent {
 
-@Component({ ... })
-export class ProfilePicExampleComponent {
+  photoURL = DEFAULT_PIC_PATH;
 
-  disabled = true;
-  defaultImage = 'PATH_TO_DEFAULT_IMAGE';
+}
+```
 
-  saveChanges(uploader: FirePhotoComponent) {
-    uploader.start();
-    this.disabled = true;
-  }
+### Two-way data binding with _ngModel_
 
-  cancel(uploader: FirePhotoComponent) {
-    uploader.reset();
-    this.disabled = true;
-  }
+```html
+<fire-photo [(ngModel)]="photoURL">
+   Upload Cover Photo
+</fire-photo>
+```
 
-  onPhotoDownloadUrl(downloadURL: string) {
-    console.log(downloadURL);
-  }
+```ts
+export class FormExampleComponent {
+
+  photoURL = DEFAULT_PIC_PATH;
+
+}
+```
+
+
+### Reactive forms
+
+```html
+<form [formGroup]="form">
+   <fire-photo formControlName="photo">
+      Upload Cover Photo
+   </fire-photo>
+</form>
+```
+
+```ts
+import { FormControl, FormGroup } from '@angular/forms';
+
+export class FormExampleComponent {
+
+  photoURL = DEFAULT_PIC_PATH;
+
+  form = new FormGroup({
+    photo: new FormControl({ value: this.photoURL })
+  });
+
 }
 ```
