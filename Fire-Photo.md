@@ -25,18 +25,7 @@ export class AppModule {
 }
 ```
 
-Now you can use `<fire-photo>`.
-
-```html
-<fire-photo [(value)]="photo" [disabled]="true"></fire-photo>
-``` 
-
-acts just like `<img [src]="photo">`.
-
-When `[disabled]` is **false**, A placeholder overlay will show on top of the default image and user will be able to drop an image file on it or he can click to open the browser file dialog (similar to Twitter).
-
-Once an image is selected, a preview image will replace the default image.
-
+Now you can use `<fire-photo>`
 
 ## Examples
 
